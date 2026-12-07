@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Styleguide — HeliosGrid Design System</title>
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="subpage">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark" aria-hidden="true">☀</span>
+        <span>HeliosGrid</span>
+      </a>
+
+      <div class="header-controls">
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Dark</span>
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="styleguide.html" class="active" aria-current="page">Styleguide</a>
+        <a href="index.html#contact" class="nav-cta">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Design System</p>
+        <h1>HeliosGrid Tokens &amp; Component Styleguide</h1>
+        <p class="page-lead">
+          Every color, type step, spacing unit, border radius, shadow, and reusable
+          UI component powered by <code>tokens.css</code> and <code>style.css</code>.
+        </p>
+        <div class="hero-actions">
+          <a href="#colors" class="btn btn-primary">Explore Tokens</a>
+          <a href="#components" class="btn btn-secondary">View Components</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Color Palette -->
+    <section class="subpage-section alt-surface" id="colors">
+      <div class="container">
+        <div class="section-heading left-mobile">
+          <p class="eyebrow">01 · Color Palette</p>
+          <h2>Primary, Secondary, Neutrals, Success &amp; Error</h2>
+          <p class="sg-section-intro">
+            All palette tokens adapt automatically when toggling between Light and Dark themes.
+          </p>
+        </div>
+
+        <div class="sg-group">
+          <h3 class="sg-group-title">Primary</h3>
+          <div class="sg-swatch-grid">
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-primary"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Primary</span>
+                <code class="sg-token-code">--color-primary</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-primary-hover"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Primary Hover</span>
+                <code class="sg-token-code">--color-primary-hover</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-primary-dark"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Primary Dark</span>
+                <code class="sg-token-code">--color-primary-dark</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-primary-light"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Primary Light</span>
+                <code class="sg-token-code">--color-primary-light</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-primary-subtle"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Primary Subtle</span>
+                <code class="sg-token-code">--color-primary-subtle</code>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sg-group">
+          <h3 class="sg-group-title">Secondary</h3>
+          <div class="sg-swatch-grid">
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-secondary"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Secondary</span>
+                <code class="sg-token-code">--color-secondary</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-secondary-hover"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Secondary Hover</span>
+                <code class="sg-token-code">--color-secondary-hover</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-secondary-light"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Secondary Light</span>
+                <code class="sg-token-code">--color-secondary-light</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-secondary-subtle"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Secondary Subtle</span>
+                <code class="sg-token-code">--color-secondary-subtle</code>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sg-group">
+          <h3 class="sg-group-title">Neutrals</h3>
+          <div class="sg-swatch-grid">
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-bg"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Background</span>
+                <code class="sg-token-code">--color-bg</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-bg-alt"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Alt Background</span>
+                <code class="sg-token-code">--color-bg-alt</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-surface"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Surface</span>
+                <code class="sg-token-code">--color-surface</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-surface-dark"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Surface Dark</span>
+                <code class="sg-token-code">--color-surface-dark</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-text"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Text Primary</span>
+                <code class="sg-token-code">--color-text</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-text-muted"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Text Muted</span>
+                <code class="sg-token-code">--color-text-muted</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-border"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Border</span>
+                <code class="sg-token-code">--color-border</code>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sg-group">
+          <h3 class="sg-group-title">Success &amp; Error</h3>
+          <div class="sg-swatch-grid">
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-success"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Success</span>
+                <code class="sg-token-code">--color-success</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-success-light"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Success Light</span>
+                <code class="sg-token-code">--color-success-light</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-success-bg"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Success Background</span>
+                <code class="sg-token-code">--color-success-bg</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-error"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Error</span>
+                <code class="sg-token-code">--color-error</code>
+              </div>
+            </div>
+            <div class="sg-swatch">
+              <div class="sg-swatch-chip swatch-error-bg"></div>
+              <div class="sg-swatch-meta">
+                <span class="sg-swatch-name">Error Background</span>
+                <code class="sg-token-code">--color-error-bg</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Type Scale -->
+    <section class="subpage-section" id="typography">
+      <div class="container">
+        <div class="section-heading left-mobile">
+          <p class="eyebrow">02 · Type Scale</p>
+          <h2>Fluid &amp; Fixed Typography Tokens</h2>
+        </div>
+
+        <div class="sg-type-list">
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-4xl · clamp(2.2rem, 4vw, 3.4rem)</code>
+            <p class="sg-type-sample type-4xl">Clean solar energy for modern homes.</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-3xl · clamp(1.9rem, 1.55rem + 1.8vw, 2.95rem)</code>
+            <p class="sg-type-sample type-3xl">Engineered for decades of output.</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-2xl · clamp(1.65rem, 3vw, 2.35rem)</code>
+            <p class="sg-type-sample type-2xl">Trusted by homeowners nationwide</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-xl · clamp(1.5rem, 1.3rem + 1.1vw, 2.15rem)</code>
+            <p class="sg-type-sample type-xl">15-Year Warranty + Yearly Care</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-lg · clamp(1.2rem, 1.1rem + 0.5vw, 1.375rem)</code>
+            <p class="sg-type-sample type-lg">High-Efficiency Monocrystalline Panels</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-md · 1.1rem</code>
+            <p class="sg-type-sample type-md">Lead paragraph copy for hero and subpage introductions.</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-base · 1rem</code>
+            <p class="sg-type-sample type-base">Base body text for descriptions, cards, and form controls.</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-sm · 0.9rem</code>
+            <p class="sg-type-sample type-sm">Secondary UI labels, navigation links, and footer text.</p>
+          </div>
+          <div class="sg-type-row">
+            <code class="sg-token-code">--text-xs · 0.8125rem</code>
+            <p class="sg-type-sample type-xs">Eyebrows, badges, helper text, and token identifiers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spacing Scale -->
+    <section class="subpage-section alt-surface" id="spacing">
+      <div class="container">
+        <div class="section-heading left-mobile">
+          <p class="eyebrow">03 · Spacing Scale</p>
+          <h2>Consistent Rhythm Tokens</h2>
+        </div>
+
+        <div class="sg-space-list">
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-1 (0.25rem / 4px)</code>
+              <div class="sg-space-bar space-w-1"></div>
+            </div>
+          </div>
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-2 (0.5rem / 8px)</code>
+              <div class="sg-space-bar space-w-2"></div>
+            </div>
+          </div>
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-3 (0.75rem / 12px)</code>
+              <div class="sg-space-bar space-w-3"></div>
+            </div>
+          </div>
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-4 (1rem / 16px)</code>
+              <div class="sg-space-bar space-w-4"></div>
+            </div>
+          </div>
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-6 (1.5rem / 24px)</code>
+              <div class="sg-space-bar space-w-6"></div>
+            </div>
+          </div>
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-8 (2rem / 32px)</code>
+              <div class="sg-space-bar space-w-8"></div>
+            </div>
+          </div>
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-12 (3rem / 48px)</code>
+              <div class="sg-space-bar space-w-12"></div>
+            </div>
+          </div>
+          <div class="sg-space-row">
+            <div class="sg-space-bar-wrap">
+              <code class="sg-token-code">--space-16 (4rem / 64px)</code>
+              <div class="sg-space-bar space-w-16"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Border Radii & Shadows -->
+    <section class="subpage-section" id="radii-shadows">
+      <div class="container">
+        <div class="section-heading left-mobile">
+          <p class="eyebrow">04 · Border Radii &amp; Shadows</p>
+          <h2>Shape &amp; Elevation Tokens</h2>
+        </div>
+
+        <div class="sg-group">
+          <h3 class="sg-group-title">Border Radii</h3>
+          <div class="sg-radii-grid">
+            <div class="sg-radius-box radius-sm">
+              <div class="sg-radius-preview radius-xs"></div>
+              <span class="sg-swatch-name">Extra Small (2px)</span>
+              <code class="sg-token-code">--radius-xs</code>
+            </div>
+            <div class="sg-radius-box radius-sm">
+              <div class="sg-radius-preview radius-sm"></div>
+              <span class="sg-swatch-name">Small (8px)</span>
+              <code class="sg-token-code">--radius-sm</code>
+            </div>
+            <div class="sg-radius-box radius-sm">
+              <div class="sg-radius-preview radius-md"></div>
+              <span class="sg-swatch-name">Medium (12px)</span>
+              <code class="sg-token-code">--radius-md</code>
+            </div>
+            <div class="sg-radius-box radius-sm">
+              <div class="sg-radius-preview radius-lg"></div>
+              <span class="sg-swatch-name">Large (16px)</span>
+              <code class="sg-token-code">--radius-lg</code>
+            </div>
+            <div class="sg-radius-box radius-sm">
+              <div class="sg-radius-preview radius-full"></div>
+              <span class="sg-swatch-name">Pill (999px)</span>
+              <code class="sg-token-code">--radius-full</code>
+            </div>
+          </div>
+        </div>
+
+        <div class="sg-group">
+          <h3 class="sg-group-title">Elevation Shadows</h3>
+          <div class="sg-shadow-grid">
+            <div class="sg-shadow-box shadow-none">
+              <span class="sg-swatch-name">None</span>
+              <code class="sg-token-code">--shadow-none</code>
+            </div>
+            <div class="sg-shadow-box shadow-sm">
+              <span class="sg-swatch-name">Small</span>
+              <code class="sg-token-code">--shadow-sm</code>
+            </div>
+            <div class="sg-shadow-box shadow-md">
+              <span class="sg-swatch-name">Medium (Cards)</span>
+              <code class="sg-token-code">--shadow-md</code>
+            </div>
+            <div class="sg-shadow-box shadow-lg">
+              <span class="sg-swatch-name">Large (Hover)</span>
+              <code class="sg-token-code">--shadow-lg</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reusable Components -->
+    <section class="subpage-section alt-surface" id="components">
+      <div class="container">
+        <div class="section-heading left-mobile">
+          <p class="eyebrow">05 · Reusable Components</p>
+          <h2>Buttons, Cards, Form Fields &amp; Navigation</h2>
+        </div>
+
+        <!-- Buttons -->
+        <div class="sg-group">
+          <h3 class="sg-group-title">Buttons</h3>
+          <div class="sg-component-panel">
+            <div class="sg-button-row">
+              <button type="button" class="btn btn-primary">Primary Action</button>
+              <button type="button" class="btn btn-secondary">Secondary Action</button>
+              <button type="button" class="btn btn-outline">Outline Action</button>
+              <button type="button" class="btn btn-danger">Destructive Action</button>
+              <button type="button" class="btn btn-primary" disabled>Disabled</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="sg-group">
+          <h3 class="sg-group-title">Cards</h3>
+          <div class="column-drop-grid cols-3">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">⚡</div>
+              <h3>Feature Card</h3>
+              <p>
+                Uses <code>--color-surface</code>, <code>--color-border</code>,
+                <code>--radius-lg</code>, and <code>--shadow-md</code>.
+              </p>
+            </article>
+
+            <blockquote class="testimonial-card">
+              <p>
+                “Testimonial cards share the exact same elevation and hover token
+                transitions as feature cards.”
+              </p>
+              <footer>
+                <strong>Elena Vance</strong>
+                <span>Austin, TX</span>
+              </footer>
+            </blockquote>
+
+            <div class="hero-card">
+              <div class="stat-label">Annual Solar Output</div>
+              <div class="stat-value">11,420 <span>kWh</span></div>
+              <div class="stat-divider"></div>
+              <div class="stat-row">
+                <span>Warranty</span>
+                <strong>15 Years</strong>
+              </div>
+              <div class="stat-row">
+                <span>Grid Offset</span>
+                <strong>94%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Fields -->
+        <div class="sg-group">
+          <h3 class="sg-group-title">Form Fields</h3>
+          <div class="sg-component-panel">
+            <form class="sg-form-grid" novalidate>
+              <div class="form-field">
+                <label for="sgName" class="form-label">Full Name</label>
+                <input
+                  id="sgName"
+                  type="text"
+                  class="form-input"
+                  placeholder="Alex Rivera"
+                />
+                <p class="form-help">Standard text input using neutral border tokens.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="sgSystem" class="form-label">System Size</label>
+                <select id="sgSystem" class="form-select">
+                  <option>6 kW Starter Home</option>
+                  <option>10 kW Family Home</option>
+                  <option>14 kW Solar + Battery</option>
+                </select>
+                <p class="form-help">Select dropdown with 44px minimum touch target.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="sgValidEmail" class="form-label">Verified Email (Success)</label>
+                <input
+                  id="sgValidEmail"
+                  type="email"
+                  class="form-input is-success"
+                  value="alex@heliosgrid.example"
+                />
+                <p class="form-help is-success">Valid email format confirmed.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="sgErrorEmail" class="form-label">Roof Address (Error)</label>
+                <input
+                  id="sgErrorEmail"
+                  type="text"
+                  class="form-input is-error"
+                  value="Invalid input"
+                  aria-invalid="true"
+                />
+                <p class="form-help is-error">Please enter a valid street address.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="sg-group">
+          <h3 class="sg-group-title">Navigation</h3>
+          <div class="sg-nav-preview">
+            <a href="index.html" class="logo">
+              <span class="logo-mark" aria-hidden="true">☀</span>
+              <span>HeliosGrid</span>
+            </a>
+            <nav class="site-nav" aria-label="Sample component navigation">
+              <a href="index.html">Home</a>
+              <a href="about.html">About</a>
+              <a href="services.html">Services</a>
+              <a href="styleguide.html" class="active" aria-current="page">Styleguide</a>
+              <a href="index.html#contact" class="nav-cta">Get a Quote</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true">☀</span>
+        <span>HeliosGrid</span>
+      </div>
+      <p class="footer-copy">© <span id="year"></span> HeliosGrid Solar. All rights reserved.</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="styleguide.html">Styleguide</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chat-widget.js"></script>
+</body>
+</html>

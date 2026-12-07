@@ -66,12 +66,14 @@ if (quoteForm && emailInput && formFeedback) {
 
     if (!email || !emailInput.checkValidity()) {
       emailInput.setAttribute("aria-invalid", "true");
+      formFeedback.classList.add("is-error");
       formFeedback.textContent = "Please enter a valid email address (e.g. you@example.com).";
       emailInput.focus();
       return;
     }
 
     emailInput.removeAttribute("aria-invalid");
+    formFeedback.classList.remove("is-error");
     formFeedback.textContent = `Thanks! We've sent a custom solar estimate request to ${email}.`;
     quoteForm.reset();
   });

@@ -1,0 +1,154 @@
+/* =========================================================
+   HeliosGrid Design Tokens
+   Single source of truth for color, typography, spacing,
+   border radii, and elevation shadows.
+   ========================================================= */
+
+:root {
+  /* Color Palette — Primary */
+  --color-primary: #0d9488;
+  --color-primary-hover: #0f766e;
+  --color-primary-dark: #065f46;
+  --color-primary-light: #2dd4bf;
+  --color-primary-subtle: #d1fae5;
+  --color-primary-tint-8: rgba(13, 148, 136, 0.08);
+  --color-primary-tint-12: rgba(16, 185, 129, 0.12);
+  --color-primary-tint-20: rgba(16, 185, 129, 0.2);
+
+  /* Color Palette — Secondary */
+  --color-secondary: #0369a1;
+  --color-secondary-hover: #075985;
+  --color-secondary-light: #38bdf8;
+  --color-secondary-subtle: #e0f2fe;
+  --color-secondary-tint-14: rgba(2, 132, 199, 0.14);
+  --color-focus-ring: #0284c7;
+
+  /* Color Palette — Neutrals */
+  --color-bg: #f0faf7;
+  --color-bg-alt: #e4f6f1;
+  --color-header-bg: rgba(240, 250, 247, 0.92);
+  --color-surface: #ffffff;
+  --color-surface-hover: #e6f7f2;
+  --color-surface-dark: #062c30;
+  --color-surface-dark-alt: #0c4a52;
+  --color-surface-input-dark: #0c3b42;
+
+  --color-text: #082f34;
+  --color-text-muted: #3b5e63;
+  --color-text-inverse: #ffffff;
+  --color-text-inverse-muted: #cbd5e1;
+  --color-text-inverse-subtle: #99d5cc;
+  --color-text-inverse-bright: #ecfdf5;
+  --color-text-inverse-soft: #cce7e2;
+
+  --color-border: #cbe5df;
+  --color-border-strong: #2dd4bf;
+  --color-border-inverse-subtle: rgba(110, 231, 183, 0.28);
+  --color-glass-subtle: rgba(255, 255, 255, 0.08);
+
+  /* Color Palette — Semantic (Success & Error) */
+  --color-success: #047857;
+  --color-success-hover: #065f46;
+  --color-success-light: #10b981;
+  --color-success-bg: #d1fae5;
+  --color-success-text: #065f46;
+  --color-success-on-dark: #6ee7b7;
+
+  --color-error: #dc2626;
+  --color-error-hover: #b91c1c;
+  --color-error-bg: #fee2e2;
+  --color-error-text: #991b1b;
+  --color-error-on-dark: #fca5a5;
+
+  /* Typography — Families */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Typography — Type Scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9rem;
+  --text-base: 1rem;
+  --text-md: 1.1rem;
+  --text-lg: clamp(1.2rem, 1.1rem + 0.5vw, 1.375rem);
+  --text-xl: clamp(1.5rem, 1.3rem + 1.1vw, 2.15rem);
+  --text-2xl: clamp(1.65rem, 3vw, 2.35rem);
+  --text-3xl: clamp(1.9rem, 1.55rem + 1.8vw, 2.95rem);
+  --text-4xl: clamp(2.2rem, 4vw, 3.4rem);
+
+  /* Typography — Line Heights, Weights & Tracking */
+  --leading-tight: 1.12;
+  --leading-snug: 1.2;
+  --leading-normal: 1.6;
+
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+
+  --tracking-tight: -0.02em;
+  --tracking-wide: 0.04em;
+  --tracking-wider: 0.08em;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 1.75rem;
+  --space-8: 2rem;
+  --space-9: 2.25rem;
+  --space-10: 2.5rem;
+  --space-11: 2.75rem;
+  --space-12: 3rem;
+  --space-15: 3.75rem;
+  --space-16: 4rem;
+  --space-18: 4.5rem;
+
+  /* Border Radii */
+  --radius-xs: 2px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-none: none;
+  --shadow-sm: 0 2px 8px rgba(6, 44, 48, 0.06);
+  --shadow-md: 0 10px 30px rgba(6, 44, 48, 0.08);
+  --shadow-lg: 0 16px 36px rgba(13, 148, 136, 0.16);
+}
+
+/* =========================================================
+   Dark Theme Token Overrides
+   ========================================================= */
+
+[data-theme="dark"] {
+  --color-primary: #14b8a6;
+  --color-primary-hover: #2dd4bf;
+  --color-primary-subtle: #0f3f45;
+  --color-primary-tint-8: rgba(20, 184, 166, 0.14);
+  --color-focus-ring: #38bdf8;
+
+  --color-bg: #041b1e;
+  --color-bg-alt: #062327;
+  --color-header-bg: rgba(4, 27, 30, 0.92);
+  --color-surface: #082c31;
+  --color-surface-hover: #0f3f45;
+  --color-surface-dark: #021214;
+
+  --color-text: #ecfdf5;
+  --color-text-muted: #99d5cc;
+  --color-border: #134e54;
+
+  --color-success-bg: #064e3b;
+  --color-success-text: #6ee7b7;
+  --color-error-bg: #7f1d1d;
+  --color-error-text: #fca5a5;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.48);
+}
